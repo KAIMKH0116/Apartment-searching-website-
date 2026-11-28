@@ -109,7 +109,7 @@
         "url": "/contact"
       }
     ],
-    "checked_at": "2026-11-27T04:39:36.819863"
+    "checked_at": "2026-11-28T04:25:02.697205"
   },
   "2f989f3395a4fcbf2c70ee5d82a1a3c3": {
     "name": "三好不動産",
@@ -442,5 +442,12 @@
       }
     ],
     "checked_at": "2026-11-27T04:39:32.818214"
+  },
+  "8bb79ffe265b98859bac5cd364530f22": {
+    "name": "ふれんず_北九州オーナーチェンジ",
+    "url": "https://www.f-takken.com/other/ownerchange-area",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "properties": [],
+    "checked_at": "2026-11-28T04:24:57.218773"
   }
 }
