@@ -8,7 +8,7 @@
     "changed": false,
     "change": null,
     "drive_link": null,
-    "checked_at": "2026-12-31T03:14:38.110362"
+    "checked_at": "2027-01-01T03:24:50.340367"
   },
   {
     "name": "デザイナーズラボ福岡",
@@ -16,9 +16,14 @@
     "selector": "",
     "area": "福岡・北九州",
     "note": "収益物件事業",
-    "changed": false,
-    "change": null,
-    "drive_link": null,
-    "checked_at": "2026-12-31T03:14:42.575232"
+    "changed": true,
+    "change": {
+      "type": "updated",
+      "message": "変化検知（+0件）",
+      "added_urls": [],
+      "property_count": 26
+    },
+    "drive_link": "https://drive.google.com/drive/folders/1kdiBA1M0DcWnCRz-p-To32tESq-z_9Mt",
+    "checked_at": "2027-01-01T03:24:56.530620"
   }
 ]
